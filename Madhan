@@ -1,0 +1,7 @@
+Class: A blueprint for creating objects. It defines the attributes and methods that the objects will have. For example, a Car class might define properties like color and speed and methods like drive().
+
+Object: An instance of a class. For example, a specific car like a Toyota is an object of the Car class.
+
+Methods: Functions defined within a class that describe the behavior of objects. For instance, a bark() method in a Dog class.
+
+Attributes: Variables within a class that store the state of an object, such as name or age.
